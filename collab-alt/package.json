@@ -1,0 +1,18 @@
+{
+  "name": "collab-alt",
+  "version": "1.0.0",
+  "main": "net/ws-server.js",
+  "scripts": {
+    "start": "node net/ws-server.js",
+    "dev": "nodemon net/ws-server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.13.0",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}

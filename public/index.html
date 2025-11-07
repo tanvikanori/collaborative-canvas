@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Collaborative Drawing Canvas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="topbar">
+    <input id="color" type="color" value="#000000" />
+    <input id="width" type="range" min="1" max="30" value="4" />
+    <button id="eraser">Eraser</button>
+    <button id="undo">Undo</button>
+    <span id="users">Users: 0</span>
+  </div>
+
+  <canvas id="board" width="900" height="600"></canvas>
+
+  <script src="client.js"></script>
+</body>
+</html>

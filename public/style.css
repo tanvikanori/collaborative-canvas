@@ -1,0 +1,22 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f9f9f9;
+}
+
+#topbar {
+  background: #fff;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+canvas {
+  display: block;
+  margin: 20px auto;
+  background: white;
+  border: 1px solid #aaa;
+  cursor: crosshair;
+}
